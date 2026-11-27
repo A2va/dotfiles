@@ -72,3 +72,4 @@ packages:
       - io.anytype.anytype
       - io.github.martchus.syncthingtray
       - org.keepassxc.KeePassXC
+      - com.gitbutler.gitbutler

@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+
+APP_NAME="but"
+FLATPAK_ID="com.gitbutler.gitbutler"
+FLATPAK_COMMAND="but"
+WRAPPER_KEEP_STDERR=1
+
+source "$HOME/.local/share/flatpak-wrapper.sh"
