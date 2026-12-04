@@ -36,6 +36,9 @@ version = "{{ $config.version }}"
         {{- if hasKey $config "bin" }}
 bin = "{{ $config.bin }}"
         {{- end }}
+        {{- if hasKey $config "options" }}
+{{ $config.options | toToml }}
+        {{- end }}
 
         {{- if hasKey $config "platforms" }}
 
